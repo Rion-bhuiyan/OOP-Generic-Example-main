@@ -157,7 +157,8 @@ This project is created for educational purposes demonstrating OOP and Generic p
 
 ## 👤 Author
 
-Your Name - [Sheikh Ahasunul Islam](https://github.com/SKahasun)
+Your Name - Al Arafat Bhuiyan
+GitHub Link: https://github.com/Rion-bhuiyan
 
 ## 🙏 Acknowledgments
 
